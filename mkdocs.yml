@@ -1,7 +1,7 @@
 site_name: KRenamer
 site_description: Python으로 배우는 완전한 소프트웨어 개발 워크플로우 - GUI 개발부터 배포까지
 site_author: KRenamer Team
-site_url: https://geniuskey.github.io/krenamer
+site_url: https://pages.euiyun.com/krenamer
 
 # Repository
 repo_name: geniuskey/krenamer
@@ -100,7 +100,7 @@ extra:
     - icon: fontawesome/brands/python
       link: https://pypi.org/project/krenamer/
     - icon: fontawesome/solid/book
-      link: https://geniuskey.github.io/krenamer
+      link: https://pages.euiyun.com/krenamer
 
 # Page tree
 nav:

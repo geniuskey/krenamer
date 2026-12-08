@@ -189,7 +189,7 @@ graph TD
 
 ### 📁 소스코드 및 리소스
 - **GitHub 저장소**: [geniuskey/krenamer](https://github.com/geniuskey/krenamer)
-- **문서**: [GitHub Pages](https://geniuskey.github.io/krenamer)
+- **문서**: [GitHub Pages](https://pages.euiyun.com/krenamer)
 - **PyPI 패키지**: `pip install krenamer`
 
 ### 💪 마지막 응원 메시지

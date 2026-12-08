@@ -273,7 +273,7 @@ make help  # 모든 명령어 보기
 ## 📞 지원
 
 - **GitHub Issues**: [이슈 제보](https://github.com/geniuskey/krenamer/issues)
-- **문서**: [프로젝트 문서](https://geniuskey.github.io/krenamer)
+- **문서**: [프로젝트 문서](https://pages.euiyun.com/krenamer)
 
 ---
 

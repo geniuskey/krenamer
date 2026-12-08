@@ -49,7 +49,7 @@ tree docs/
 site_name: KRenamer Documentation
 site_description: Korean Windows GUI file renaming tool documentation
 site_author: KRenamer Team
-site_url: https://geniuskey.github.io/krenamer
+site_url: https://pages.euiyun.com/krenamer
 
 # Repository
 repo_name: geniuskey/krenamer
